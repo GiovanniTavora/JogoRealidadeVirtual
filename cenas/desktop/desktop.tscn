@@ -61,9 +61,9 @@ texture_margin_bottom = 4.0
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o85c1"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_pxgom"]
-atlas = ExtResource("13_k25gi")
-region = Rect2(33.15663, 32.771175, 32, 32)
+[sub_resource type="AtlasTexture" id="AtlasTexture_pg7fa"]
+atlas = ExtResource("6_k25gi")
+region = Rect2(128.16855, 1.57341, 65.174484, 57.643204)
 
 [sub_resource type="GDScript" id="GDScript_pg7fa"]
 script/source = "extends TextureButton
@@ -83,9 +83,9 @@ func _process(delta: float) -> void:
 atlas = ExtResource("13_k25gi")
 region = Rect2(159.45027, 63.765255, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_pg7fa"]
-atlas = ExtResource("6_k25gi")
-region = Rect2(128.16855, 1.57341, 65.174484, 57.643204)
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxgom"]
+atlas = ExtResource("13_k25gi")
+region = Rect2(33.15663, 32.771175, 32, 32)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pg7fa"]
 load_path = "res://.godot/imported/file_icons.png-5f34927eba2da23dd6eea1728d173e2a.ctex"
@@ -1048,32 +1048,32 @@ offset_right = 314.0
 offset_bottom = 61.5
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 150
+theme_override_constants/separation = 261
 
-[node name="minigame_arquivo" type="PanelContainer" parent="HBoxContainer2" unique_id=1868302682]
+[node name="minigame_firewall" type="PanelContainer" parent="HBoxContainer2" unique_id=1064164909]
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_o85c1")
 metadata/_edit_lock_ = true
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer2/minigame_arquivo" unique_id=1381909338]
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer2/minigame_firewall" unique_id=694142880]
 layout_mode = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
-[node name="IconeMinigameArquivo" type="TextureButton" parent="HBoxContainer2/minigame_arquivo/VBoxContainer" unique_id=1655211219]
+[node name="IconeFirewall" type="TextureButton" parent="HBoxContainer2/minigame_firewall/VBoxContainer" unique_id=1553410640]
 texture_filter = 1
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-texture_normal = SubResource("AtlasTexture_pxgom")
+texture_normal = SubResource("AtlasTexture_pg7fa")
 stretch_mode = 5
 script = SubResource("GDScript_pg7fa")
 metadata/_edit_lock_ = true
 
-[node name="Label" type="Label" parent="HBoxContainer2/minigame_arquivo/VBoxContainer" unique_id=268992729]
+[node name="Label" type="Label" parent="HBoxContainer2/minigame_firewall/VBoxContainer" unique_id=769842402]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_iqmm2")
 theme_override_font_sizes/font_size = 55
-text = "Caça-Arquivos"
+text = " Firewall"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_trim_flags = 128
@@ -1123,30 +1123,30 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 195
 
-[node name="minigame_firewall" type="PanelContainer" parent="VBoxContainer3" unique_id=1064164909]
+[node name="minigame_arquivo" type="PanelContainer" parent="VBoxContainer3" unique_id=1868302682]
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_o85c1")
 metadata/_edit_lock_ = true
 
-[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer3/minigame_firewall" unique_id=694142880]
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer3/minigame_arquivo" unique_id=1381909338]
 layout_mode = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
-[node name="IconeFirewall" type="TextureButton" parent="VBoxContainer3/minigame_firewall/VBoxContainer" unique_id=1553410640]
+[node name="IconeMinigameArquivo" type="TextureButton" parent="VBoxContainer3/minigame_arquivo/VBoxContainer" unique_id=1655211219]
 texture_filter = 1
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-texture_normal = SubResource("AtlasTexture_pg7fa")
+texture_normal = SubResource("AtlasTexture_pxgom")
 stretch_mode = 5
 script = SubResource("GDScript_pg7fa")
 metadata/_edit_lock_ = true
 
-[node name="Label" type="Label" parent="VBoxContainer3/minigame_firewall/VBoxContainer" unique_id=769842402]
+[node name="Label" type="Label" parent="VBoxContainer3/minigame_arquivo/VBoxContainer" unique_id=268992729]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_iqmm2")
 theme_override_font_sizes/font_size = 55
-text = " Firewall"
+text = "Caça-Arquivos"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_trim_flags = 128
@@ -2336,13 +2336,13 @@ metadata/_edit_lock_ = true
 [connection signal="close_requested" from="Window" to="." method="_on_window_close_requested"]
 [connection signal="pressed" from="Window/Cabecalho/sair_janela" to="." method="_on_button_pressed_x"]
 [connection signal="pressed" from="Window/Cabecalho/sair_janela" to="." method="_on_sair_janela_pressed"]
-[connection signal="pressed" from="HBoxContainer2/minigame_arquivo/VBoxContainer/IconeMinigameArquivo" to="." method="_on_icone_minigame_arquivo_pressed"]
-[connection signal="pressed" from="HBoxContainer2/minigame_arquivo/VBoxContainer/IconeMinigameArquivo" to="HBoxContainer2/minigame_arquivo/VBoxContainer/IconeMinigameArquivo" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer2/minigame_firewall/VBoxContainer/IconeFirewall" to="." method="_on_icone_minigame_firewall_pressed"]
+[connection signal="pressed" from="HBoxContainer2/minigame_firewall/VBoxContainer/IconeFirewall" to="." method="_on_icone_firewall_pressed"]
+[connection signal="pressed" from="HBoxContainer2/minigame_firewall/VBoxContainer/IconeFirewall" to="HBoxContainer2/minigame_firewall/VBoxContainer/IconeFirewall" method="_on_pressed"]
 [connection signal="pressed" from="HBoxContainer2/minigame_interrupcao/VBoxContainer/IconeMinigameInterrupcao" to="." method="_on_icone_minigame_interrupcao_pressed"]
 [connection signal="pressed" from="HBoxContainer2/minigame_interrupcao/VBoxContainer/IconeMinigameInterrupcao" to="HBoxContainer2/minigame_interrupcao/VBoxContainer/IconeMinigameInterrupcao" method="_on_pressed"]
-[connection signal="pressed" from="VBoxContainer3/minigame_firewall/VBoxContainer/IconeFirewall" to="." method="_on_icone_minigame_firewall_pressed"]
-[connection signal="pressed" from="VBoxContainer3/minigame_firewall/VBoxContainer/IconeFirewall" to="." method="_on_icone_firewall_pressed"]
-[connection signal="pressed" from="VBoxContainer3/minigame_firewall/VBoxContainer/IconeFirewall" to="VBoxContainer3/minigame_firewall/VBoxContainer/IconeFirewall" method="_on_pressed"]
+[connection signal="pressed" from="VBoxContainer3/minigame_arquivo/VBoxContainer/IconeMinigameArquivo" to="." method="_on_icone_minigame_arquivo_pressed"]
+[connection signal="pressed" from="VBoxContainer3/minigame_arquivo/VBoxContainer/IconeMinigameArquivo" to="VBoxContainer3/minigame_arquivo/VBoxContainer/IconeMinigameArquivo" method="_on_pressed"]
 [connection signal="pressed" from="VBoxContainer3/programa_opcoes/VBoxContainer/TextureButtonConfig" to="." method="_on_texture_button_config_pressed"]
 [connection signal="pressed" from="Window_Minigame_Arquivos/Cabecalho/sair_janela" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Window_Minigame_Arquivos/Cabecalho/sair_janela" to="." method="_on_sair_janela_pressed"]

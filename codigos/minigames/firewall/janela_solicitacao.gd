@@ -19,6 +19,7 @@ var resolvida := false
 @onready var label_deseja_acessar: Label = $Margem/Conteudo/LabelDesejaAcessar
 
 func _ready() -> void:
+	z_index = 10
 	barra_titulo.gui_input.connect(_ao_receber_input)
 	timer_solicitacao.timeout.connect(_ao_tempo_esgotado)
 	botao_permitir.pressed.connect(_ao_clicar_permitir)

@@ -568,7 +568,7 @@ offset_transform_enabled = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_8dgsm")
 theme_override_font_sizes/font_size = 45
-text = "Tempo: 1:10"
+text = "Tempo: 2:00"
 
 [node name="Pontuacao" type="Label" parent="PanelContainer/HUD" unique_id=1755464531]
 layout_mode = 2
@@ -588,7 +588,7 @@ mouse_filter = 2
 metadata/_edit_lock_ = true
 
 [node name="TimerPartida" type="Timer" parent="." unique_id=1319005056]
-wait_time = 70.0
+wait_time = 120.0
 one_shot = true
 
 [node name="MusicaFirewall" type="AudioStreamPlayer" parent="." unique_id=887185746]
@@ -725,24 +725,27 @@ offset_left = 76.0
 offset_top = 91.0
 offset_right = 258.0
 offset_bottom = 810.0
+mouse_filter = 2
 theme_override_constants/separation = 51
 
 [node name="programa" type="PanelContainer" parent="VBoxContainer" unique_id=1533984254]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/programa" unique_id=135449326]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
-[node name="Icone" type="TextureButton" parent="VBoxContainer/programa/VBoxContainer" unique_id=1253561348]
+[node name="Icone" type="TextureRect" parent="VBoxContainer/programa/VBoxContainer" unique_id=571201799]
 texture_filter = 1
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 mouse_filter = 2
-texture_normal = SubResource("AtlasTexture_22x0i")
+texture = SubResource("AtlasTexture_22x0i")
 stretch_mode = 5
 metadata/_edit_lock_ = true
 
@@ -758,11 +761,13 @@ metadata/_edit_lock_ = true
 
 [node name="programa2" type="PanelContainer" parent="VBoxContainer" unique_id=101652865]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/programa2" unique_id=79833858]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -787,11 +792,13 @@ metadata/_edit_lock_ = true
 
 [node name="programa3" type="PanelContainer" parent="VBoxContainer" unique_id=1387401851]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/programa3" unique_id=480471129]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -816,11 +823,13 @@ metadata/_edit_lock_ = true
 
 [node name="programa4" type="PanelContainer" parent="VBoxContainer" unique_id=767368747]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/programa4" unique_id=820849040]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -845,11 +854,13 @@ metadata/_edit_lock_ = true
 
 [node name="programa5" type="PanelContainer" parent="VBoxContainer" unique_id=750405011]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/programa5" unique_id=1251346537]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -878,15 +889,18 @@ offset_left = 1729.0
 offset_top = 193.0
 offset_right = 1911.0
 offset_bottom = 912.0
+mouse_filter = 2
 theme_override_constants/separation = 51
 
 [node name="programa" type="PanelContainer" parent="VBoxContainer2" unique_id=1859625414]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer2/programa" unique_id=950504682]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -911,11 +925,13 @@ metadata/_edit_lock_ = true
 
 [node name="programa2" type="PanelContainer" parent="VBoxContainer2" unique_id=2031980802]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer2/programa2" unique_id=1862164863]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -945,6 +961,7 @@ metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer2/programa3" unique_id=133048748]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -974,6 +991,7 @@ metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer2/programa4" unique_id=1540859548]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -1002,15 +1020,18 @@ offset_left = 676.0
 offset_top = 82.0
 offset_right = 1200.0
 offset_bottom = 185.0
+mouse_filter = 2
 theme_override_constants/separation = 51
 
 [node name="programa" type="PanelContainer" parent="HBoxContainer" unique_id=504822487]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/programa" unique_id=1108905631]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -1035,11 +1056,13 @@ metadata/_edit_lock_ = true
 
 [node name="programa2" type="PanelContainer" parent="HBoxContainer" unique_id=1731048004]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/programa2" unique_id=1223856178]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -1064,11 +1087,13 @@ metadata/_edit_lock_ = true
 
 [node name="programa3" type="PanelContainer" parent="HBoxContainer" unique_id=1232267676]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/programa3" unique_id=1799393505]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -1093,11 +1118,13 @@ metadata/_edit_lock_ = true
 
 [node name="programa4" type="PanelContainer" parent="HBoxContainer" unique_id=1546452636]
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_rwo13")
 metadata/_edit_lock_ = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/programa4" unique_id=880224301]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = -9
 metadata/_edit_lock_ = true
 
@@ -1137,7 +1164,6 @@ offset_bottom = 1066.0
 
 [connection signal="pressed" from="Panel/botao_voltar" to="." method="_on_botao_voltar_pressed"]
 [connection signal="mouse_entered" from="Window_Resultado/Cabecalho/Panel/BotaoContinuar" to="." method="_on_botao_continuar_mouse_entered"]
-[connection signal="pressed" from="VBoxContainer/programa/VBoxContainer/Icone" to="VBoxContainer/programa/VBoxContainer/Icone" method="_on_pressed"]
 [connection signal="pressed" from="VBoxContainer/programa2/VBoxContainer/Icone2" to="VBoxContainer/programa2/VBoxContainer/Icone2" method="_on_pressed"]
 [connection signal="pressed" from="VBoxContainer/programa3/VBoxContainer/Icone3" to="VBoxContainer/programa3/VBoxContainer/Icone3" method="_on_pressed"]
 [connection signal="pressed" from="VBoxContainer/programa4/VBoxContainer/Icone4" to="VBoxContainer/programa4/VBoxContainer/Icone4" method="_on_pressed"]
