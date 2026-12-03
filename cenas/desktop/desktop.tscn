@@ -946,7 +946,7 @@ metadata/_edit_lock_ = true
 [node name="Window" type="Window" parent="." unique_id=1860288022]
 oversampling_override = 1.0
 initial_position = 3
-size = Vector2i(1300, 553)
+size = Vector2i(1300, 606)
 current_screen = 0
 borderless = true
 theme_override_constants/close_h_offset = 17
@@ -1016,7 +1016,7 @@ anchor_right = 1.0
 offset_left = 12.0
 offset_top = 179.0
 offset_right = -23.0
-offset_bottom = 530.0
+offset_bottom = 593.0
 grow_horizontal = 2
 
 [node name="Label" type="Label" parent="Window/Cabecalho/Panel" unique_id=980895714]
@@ -1033,7 +1033,8 @@ text = "O sistema operacional está com problemas
 e precisa da sua ajuda para voltar a funcionar!
 
 Resolva os desafios dos três minigames 
-para reparar as falhas e restaurar o sistema."
+para reparar as falhas e restaurar o sistema.
+Clique em um dos três ícones para começar!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
