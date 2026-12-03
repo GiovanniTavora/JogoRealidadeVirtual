@@ -946,9 +946,8 @@ metadata/_edit_lock_ = true
 [node name="Window" type="Window" parent="." unique_id=1860288022]
 oversampling_override = 1.0
 initial_position = 3
-size = Vector2i(1100, 600)
+size = Vector2i(1300, 553)
 current_screen = 0
-visible = false
 borderless = true
 theme_override_constants/close_h_offset = 17
 theme_override_constants/close_v_offset = 23
@@ -967,6 +966,7 @@ patch_margin_left = 4
 patch_margin_top = 4
 patch_margin_right = 4
 patch_margin_bottom = 4
+metadata/_edit_lock_ = true
 
 [node name="Cabecalho" type="NinePatchRect" parent="Window" unique_id=588866098]
 anchors_preset = 10
@@ -988,7 +988,7 @@ grow_horizontal = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("1_iqmm2")
 theme_override_font_sizes/font_size = 85
-text = "BEM-VINDO!"
+text = "BEM-VINDO AO SYSTEM FIXER!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -1016,22 +1016,24 @@ anchor_right = 1.0
 offset_left = 12.0
 offset_top = 179.0
 offset_right = -23.0
-offset_bottom = 565.0
+offset_bottom = 530.0
 grow_horizontal = 2
 
 [node name="Label" type="Label" parent="Window/Cabecalho/Panel" unique_id=980895714]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
-offset_top = 64.0
-offset_bottom = 289.0
+offset_top = 1.0
+offset_bottom = 338.0
 grow_horizontal = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("1_iqmm2")
-theme_override_font_sizes/font_size = 85
-text = "Bem-vindo ao System Fixer!
-Clique em um dos três ícones de 
-minigames para começar!"
+theme_override_font_sizes/font_size = 75
+text = "O sistema operacional está com problemas
+e precisa da sua ajuda para voltar a funcionar!
+
+Resolva os desafios dos três minigames 
+para reparar as falhas e restaurar o sistema."
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -1678,10 +1680,10 @@ offset_bottom = 371.0
 grow_horizontal = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("1_iqmm2")
-theme_override_font_sizes/font_size = 80
-text = "Memorize a sequência numérica
-e encontre os números 
-na ordem correta!"
+theme_override_font_sizes/font_size = 75
+text = "Memorize a sequência numérica e 
+encontre os números na 
+ordem correta!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
