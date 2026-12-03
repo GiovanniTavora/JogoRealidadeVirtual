@@ -1,5 +1,5 @@
 extends Node
-const META_POR_MINIGAME := 20
+const META_POR_MINIGAME := 15
 
 var pontuacao_firewall := 0
 var pontuacao_caca_arquivos := 0

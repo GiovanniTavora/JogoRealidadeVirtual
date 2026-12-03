@@ -134,7 +134,7 @@ func _ao_tempo_esgotado() -> void:
 	if pontuacao >= ProgressoJogo.META_POR_MINIGAME:
 		musica_firewall.stop()
 		musica_vitoria.play()
-		label_pontuacao_final.text = "Meta atingida! %d/20 pontos" % pontuacao
+		label_pontuacao_final.text = "Meta atingida! %d/15 pontos" % pontuacao
 	else:
 		musica_firewall.stop()
 		musica_game_over.play()
