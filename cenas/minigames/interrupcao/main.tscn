@@ -463,6 +463,7 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_rg0ef")
 text = "Voltar ao Desktop"
 
 [node name="Button" type="Button" parent="." unique_id=1961677958]
+visible = false
 layout_mode = 0
 offset_left = 1672.0
 offset_top = 973.0

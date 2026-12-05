@@ -1,5 +1,4 @@
 extends Control
-var janela_inicial_exibida := false
 @onready var pet_vitoria: AnimatedSprite2D = $WindowVitoria/Cabecalho/Panel/PetVitoria
 @onready var pet: AnimatedSprite2D = $AnimatedSprite2D
 
@@ -7,6 +6,7 @@ func _process(delta: float) -> void:
 	pass
 
 func _ready():
+	print("Janela inicial exibida: ", ProgressoJogo.janela_inicial_exibida)
 	atualizar_progresso()
 	verificar_vitoria()
 	if not ProgressoJogo.janela_inicial_exibida:

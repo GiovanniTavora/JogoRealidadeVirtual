@@ -106,7 +106,6 @@ var partida_encerrada := false
 @onready var label_pontuacao: Label = $PanelContainer/HUD/Pontuacao
 @onready var label_pontuacao_final: Label = $Window_Resultado/Cabecalho/Panel/LabelPontuacaoFinal
 @onready var botao_continuar: Button = $Window_Resultado/Cabecalho/Panel/BotaoContinuar
-@onready var musica: AudioStreamPlayer = $AudioStreamPlayer
 @onready var popup: AudioStreamPlayer = $Popup
 @onready var som_positivo: AudioStreamPlayer = $SomPositivo
 @onready var som_negativo: AudioStreamPlayer = $SomNegativo
