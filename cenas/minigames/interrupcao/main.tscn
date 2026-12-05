@@ -591,6 +591,7 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_etyam")
 text = "Voltar"
 
 [node name="Metas" type="PanelContainer" parent="." unique_id=454970174]
+visible = false
 layout_mode = 0
 offset_left = 115.0
 offset_top = 596.0

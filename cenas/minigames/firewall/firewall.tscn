@@ -1156,6 +1156,7 @@ stream = ExtResource("30_oypme")
 bus = &"Music"
 
 [node name="Button" type="Button" parent="." unique_id=1247552618]
+visible = false
 layout_mode = 0
 offset_left = 1674.0
 offset_top = 982.0
